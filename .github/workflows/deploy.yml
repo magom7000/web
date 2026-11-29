@@ -54,12 +54,23 @@ jobs:
           SFTP_PORT: ${{ secrets.SFTP_PORT }}
           SFTP_USER: ${{ secrets.SFTP_USER }}
           SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+          SFTP_KEY: ${{ secrets.SFTP_KEY }}
           SFTP_DIR: ${{ secrets.SFTP_DIR }}
         run: |
-          if [ -z "$SFTP_HOST" ] || [ -z "$SFTP_USER" ] || [ -z "$SFTP_PASSWORD" ]; then echo "SFTP secrets missing - skipping upload"; exit 0; fi
+          if [ -z "$SFTP_HOST" ] || [ -z "$SFTP_USER" ] || { [ -z "$SFTP_PASSWORD" ] && [ -z "$SFTP_KEY" ]; }; then echo "SFTP secrets missing - skipping upload"; exit 0; fi
           sudo apt-get update -qq && sudo apt-get install -y -qq lftp
           DIR="${SFTP_DIR%/}/"
-          lftp -u "$SFTP_USER","$SFTP_PASSWORD" -p "${SFTP_PORT:-22}" "sftp://$SFTP_HOST" <<EOF
+          SECRET="$SFTP_PASSWORD"
+          if [ -n "$SFTP_KEY" ]; then
+            mkdir -p ~/.ssh && chmod 700 ~/.ssh
+            printf '%s\n' "$SFTP_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+            echo "set sftp:connect-program \"ssh -a -x -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new\"" > ~/.lftprc
+            SECRET="unused"
+            echo "Anmeldung per SSH-Schlüssel"
+          else
+            echo "Anmeldung per Passwort"
+          fi
+          lftp -u "$SFTP_USER","$SECRET" -p "${SFTP_PORT:-22}" "sftp://$SFTP_HOST" <<EOF
           set sftp:auto-confirm yes
           set net:max-retries 3
           set net:timeout 30
