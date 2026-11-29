@@ -60,8 +60,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.setServerOptions({ watch: ['src/css/**', 'src/js/**'] });
   eleventyConfig.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js' });
   eleventyConfig.addPassthroughCopy({ 'node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-{300,400,500,600}-normal.woff2': 'fonts' });
-  eleventyConfig.addPassthroughCopy({ 'node_modules/decap-cms/dist/*decap-cms.js': 'admin/decap' });
-  eleventyConfig.addPassthroughCopy({ 'src/admin': 'admin' });
+  eleventyConfig.addPassthroughCopy({ 'node_modules/decap-cms/dist/*decap-cms.js': 'verwaltung/decap' });
+  eleventyConfig.addPassthroughCopy({ 'src/verwaltung': 'verwaltung' });
   eleventyConfig.addPassthroughCopy({ 'src/static': '/' }, { dot: true });
   eleventyConfig.addPassthroughCopy({ 'src/images/uploads': 'images/uploads' });
   eleventyConfig.ignores.add('src/images/**');
