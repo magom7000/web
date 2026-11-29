@@ -1,5 +1,6 @@
 ---
 title: Latinale Sur
+cover_fit: pad
 kind: Festival
 kind_pt: Festival
 text: 'Chilenischer Ableger des von Timo Berger und Rike Bolte gegründeten Literaturfestivals „Latinale“. Seit 2019 jährlich stattfindend. Zunächst in Concepción, später unter der Leitung von Alina Neumeyer in Valparaíso. Die Fotos stammen von der ersten Auflage 2019. Zu sehen sind: Timo Berger, Érica Zíngano, Elvira Hernández, Luis Chaves, Sergio Raimondi, Elisa Balmaceda, Damaris Calderón, Martín Gubbins, Mário Gomes, Ann Cotten und Takashi Doi. Fotos: Claudio Quiroz. Grafik: Marco Ugolini.'

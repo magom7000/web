@@ -47,6 +47,8 @@ collections:
       value: ''
     - label: Ganz zeigen (nicht beschneiden)
       value: contain
+    - label: Ganz zeigen, mit Rand
+      value: pad
   - label: Gattung (Deutsch)
     name: kind
     widget: string
@@ -347,6 +349,8 @@ collections:
       value: ''
     - label: Ganz zeigen (nicht beschneiden)
       value: contain
+    - label: Ganz zeigen, mit Rand
+      value: pad
   - label: Land (Deutsch)
     name: country
     widget: string
@@ -514,6 +518,8 @@ collections:
       value: ''
     - label: Ganz zeigen (nicht beschneiden)
       value: contain
+    - label: Ganz zeigen, mit Rand
+      value: pad
   - label: Text (Deutsch)
     name: text
     widget: markdown
@@ -624,6 +630,8 @@ collections:
       value: ''
     - label: Ganz zeigen (nicht beschneiden)
       value: contain
+    - label: Ganz zeigen, mit Rand
+      value: pad
   - label: Art (Deutsch)
     name: kind
     widget: string

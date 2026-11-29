@@ -98,7 +98,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addAsyncShortcode('cover', async (src, alt, fit) => {
     const m = await meta(src, [600, 1000, 1400]);
     const l = m.jpeg[m.jpeg.length - 1];
-    return pic(m, alt, '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', false, (l.height > l.width || fit === 'contain') ? 'cover portrait' : 'cover');
+    return pic(m, alt, '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', false, fit === 'pad' ? 'cover portrait pad' : (l.height > l.width || fit === 'contain') ? 'cover portrait' : 'cover');
   });
   eleventyConfig.addAsyncShortcode('hero', async (src, alt) => {
     const m = await meta(src, [750, 1500]);
