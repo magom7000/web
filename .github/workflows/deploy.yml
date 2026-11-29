@@ -65,14 +65,6 @@ jobs:
           set net:timeout 30
           mirror -R --parallel=4 --ignore-time _site/img "${DIR}img"
           mirror -R --parallel=4 --ignore-time _site/images "${DIR}images"
-          mirror -R --parallel=4 --delete --exclude-glob .well-known/ --exclude-glob cgi-bin/ --exclude-glob img/ --exclude-glob images/ _site "${DIR}"
-          bye
-          EOF
-          echo "--- Serververzeichnis nach dem Upload ---"
-          lftp -u "$SFTP_USER","$SFTP_PASSWORD" -p "${SFTP_PORT:-22}" "sftp://$SFTP_HOST" <<EOF
-          set sftp:auto-confirm yes
-          pwd
-          ls /
-          ls "${DIR}"
+          mirror -R --parallel=4 --delete --exclude-glob .well-known/ --exclude-glob cgi-bin/ --exclude-glob img/ --exclude-glob images/ _site "${DIR%/}"
           bye
           EOF
