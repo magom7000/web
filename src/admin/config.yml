@@ -1,0 +1,903 @@
+# Decap-CMS-Konfiguration
+backend:
+  name: github
+  repo: magom7000/web
+  branch: main
+  base_url: https://mariogomes.net
+  auth_endpoint: auth/
+locale: de
+site_url: https://mariogomes.net
+display_url: https://mariogomes.net
+publish_mode: simple
+media_folder: src/images/uploads
+public_folder: /images/uploads
+collections:
+- name: text
+  label: Literarische Veröffentlichungen
+  label_singular: Literarische Veröffentlichungen
+  folder: src/content/text
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: title
+  summary: '{{title}} ({{year}})'
+  description: ''
+  fields:
+  - label: Titel
+    name: title
+    widget: string
+  - label: Titel (Português, nur falls abweichend)
+    name: title_pt
+    widget: string
+    required: false
+  - label: Jahr
+    name: year
+    widget: string
+    required: false
+    hint: z. B. 2025 oder 2008/2009
+  - label: Gattung (Deutsch)
+    name: kind
+    widget: string
+    required: false
+    hint: z. B. Roman
+  - label: Gattung (Português)
+    name: kind_pt
+    widget: string
+    required: false
+    hint: z. B. Roman
+  - label: Verlag (Deutsch)
+    name: publisher
+    widget: string
+    required: false
+    hint: 'z. B. Berlin: Diaphanes'
+  - label: Verlag (Português)
+    name: publisher_pt
+    widget: string
+    required: false
+    hint: 'z. B. Berlin: Diaphanes'
+  - label: Beschreibung (Deutsch)
+    name: text
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Beschreibung (Português)
+    name: text_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Pressestimmen
+    name: quotes
+    widget: list
+    required: false
+    summary: '{{fields.source}}'
+    fields:
+    - label: Zitat (Deutsch)
+      name: text
+      widget: text
+    - label: Zitat (Português)
+      name: text_pt
+      widget: text
+      required: false
+    - label: Quelle
+      name: source
+      widget: string
+  - label: Links
+    name: links
+    widget: list
+    required: false
+    summary: '{{fields.label}}'
+    fields:
+    - label: Art
+      name: label
+      widget: select
+      options:
+      - label: Info
+        value: info
+      - label: Trailer
+        value: trailer
+      - label: Stream / Ansehen
+        value: stream
+      - label: Webseite
+        value: web
+      - label: Hören
+        value: listen
+      - label: Live-Mitschnitt
+        value: live
+      - label: Web-Archiv
+        value: archive
+    - label: Adresse (URL)
+      name: url
+      widget: string
+  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+    name: images
+    widget: list
+    required: false
+    summary: '{{fields.image}}'
+    fields:
+    - label: Bild
+      name: image
+      widget: image
+      choose_url: false
+    - label: Bildunterschrift (Deutsch)
+      name: caption
+      widget: string
+      required: false
+    - label: Bildunterschrift (Português)
+      name: caption_pt
+      widget: string
+      required: false
+    - label: Fotonachweis
+      name: credit
+      widget: string
+      required: false
+- name: weitere
+  label: Weitere Veröffentlichungen
+  label_singular: Weitere Veröffentlichungen
+  folder: src/content/weitere
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: title
+  summary: '{{title}} ({{year}})'
+  description: ''
+  fields:
+  - label: Kurztitel (nur für die Liste hier)
+    name: title
+    widget: string
+  - label: Jahr
+    name: year
+    widget: string
+  - label: Eintrag (Deutsch)
+    name: text
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Eintrag (Português)
+    name: text_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+- name: uebersetzungen
+  label: Übersetzungen
+  label_singular: Übersetzungen
+  folder: src/content/uebersetzungen
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: title
+  summary: '{{title}} ({{year}})'
+  description: ''
+  fields:
+  - label: Titel
+    name: title
+    widget: string
+  - label: Titel (Português, nur falls abweichend)
+    name: title_pt
+    widget: string
+    required: false
+  - label: Jahr
+    name: year
+    widget: string
+    required: false
+    hint: z. B. 2025 oder 2008/2009
+  - label: Autor/in des Originals
+    name: author
+    widget: string
+    required: false
+  - label: Originaltitel
+    name: original_title
+    widget: string
+    required: false
+  - label: Gattung (Deutsch)
+    name: kind
+    widget: string
+    required: false
+  - label: Gattung (Português)
+    name: kind_pt
+    widget: string
+    required: false
+  - label: Sprachrichtung (Deutsch)
+    name: direction
+    widget: string
+    required: false
+    hint: z. B. Deutsch–Portugiesisch
+  - label: Sprachrichtung (Português)
+    name: direction_pt
+    widget: string
+    required: false
+    hint: z. B. Deutsch–Portugiesisch
+  - label: Zusammenarbeit (Deutsch)
+    name: collab
+    widget: string
+    required: false
+    hint: z. B. mit dem Kollektiv Red Ü
+  - label: Zusammenarbeit (Português)
+    name: collab_pt
+    widget: string
+    required: false
+    hint: z. B. mit dem Kollektiv Red Ü
+  - label: Verlag (Deutsch)
+    name: publisher
+    widget: string
+    required: false
+  - label: Verlag (Português)
+    name: publisher_pt
+    widget: string
+    required: false
+  - label: Anmerkung (z. B. Preis) (Deutsch)
+    name: text
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Anmerkung (z. B. Preis) (Português)
+    name: text_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+    name: images
+    widget: list
+    required: false
+    summary: '{{fields.image}}'
+    fields:
+    - label: Bild
+      name: image
+      widget: image
+      choose_url: false
+    - label: Bildunterschrift (Deutsch)
+      name: caption
+      widget: string
+      required: false
+    - label: Bildunterschrift (Português)
+      name: caption_pt
+      widget: string
+      required: false
+    - label: Fotonachweis
+      name: credit
+      widget: string
+      required: false
+- name: film
+  label: Film
+  label_singular: Film
+  folder: src/content/film
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: title
+  summary: '{{title}} ({{year}})'
+  description: Die Reihenfolge der Filme legst du unter „Reihenfolge“ fest.
+  fields:
+  - label: Titel
+    name: title
+    widget: string
+  - label: Titel (Português, nur falls abweichend)
+    name: title_pt
+    widget: string
+    required: false
+  - label: Jahr
+    name: year
+    widget: string
+    required: false
+    hint: z. B. 2025 oder 2008/2009
+  - label: Land (Deutsch)
+    name: country
+    widget: string
+    required: false
+  - label: Land (Português)
+    name: country_pt
+    widget: string
+    required: false
+  - label: Gattung (Dauer) (Deutsch)
+    name: kind
+    widget: string
+    required: false
+    hint: z. B. Dokumentarfilm (27')
+  - label: Gattung (Dauer) (Português)
+    name: kind_pt
+    widget: string
+    required: false
+    hint: z. B. Dokumentarfilm (27')
+  - label: Format
+    name: format
+    widget: string
+    required: false
+  - label: Funktion (Deutsch)
+    name: role
+    widget: string
+    required: false
+  - label: Funktion (Português)
+    name: role_pt
+    widget: string
+    required: false
+  - label: Beschreibung (Deutsch)
+    name: text
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Beschreibung (Português)
+    name: text_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Credits / Premiere (Deutsch)
+    name: credits
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Credits / Premiere (Português)
+    name: credits_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Links
+    name: links
+    widget: list
+    required: false
+    summary: '{{fields.label}}'
+    fields:
+    - label: Art
+      name: label
+      widget: select
+      options:
+      - label: Info
+        value: info
+      - label: Trailer
+        value: trailer
+      - label: Stream / Ansehen
+        value: stream
+      - label: Webseite
+        value: web
+      - label: Hören
+        value: listen
+      - label: Live-Mitschnitt
+        value: live
+      - label: Web-Archiv
+        value: archive
+    - label: Adresse (URL)
+      name: url
+      widget: string
+  - label: Video-Einbettung (Vimeo- oder YouTube-Adresse)
+    name: video
+    widget: string
+    required: false
+    hint: Wird erst nach Klick des Besuchers geladen (kein Tracking vorab).
+  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+    name: images
+    widget: list
+    required: false
+    summary: '{{fields.image}}'
+    fields:
+    - label: Bild
+      name: image
+      widget: image
+      choose_url: false
+    - label: Bildunterschrift (Deutsch)
+      name: caption
+      widget: string
+      required: false
+    - label: Bildunterschrift (Português)
+      name: caption_pt
+      widget: string
+      required: false
+    - label: Fotonachweis
+      name: credit
+      widget: string
+      required: false
+- name: sound
+  label: Sound
+  label_singular: Sound
+  folder: src/content/sound
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: title
+  summary: '{{title}} ({{year}})'
+  description: ''
+  fields:
+  - label: Titel
+    name: title
+    widget: string
+  - label: Titel (Português, nur falls abweichend)
+    name: title_pt
+    widget: string
+    required: false
+  - label: Jahr
+    name: year
+    widget: string
+    required: false
+    hint: z. B. 2025 oder 2008/2009
+  - label: Text (Deutsch)
+    name: text
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Text (Português)
+    name: text_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Links
+    name: links
+    widget: list
+    required: false
+    summary: '{{fields.label}}'
+    fields:
+    - label: Art
+      name: label
+      widget: select
+      options:
+      - label: Info
+        value: info
+      - label: Trailer
+        value: trailer
+      - label: Stream / Ansehen
+        value: stream
+      - label: Webseite
+        value: web
+      - label: Hören
+        value: listen
+      - label: Live-Mitschnitt
+        value: live
+      - label: Web-Archiv
+        value: archive
+    - label: Adresse (URL)
+      name: url
+      widget: string
+  - label: Video-Einbettung (Vimeo- oder YouTube-Adresse)
+    name: video
+    widget: string
+    required: false
+    hint: Wird erst nach Klick des Besuchers geladen (kein Tracking vorab).
+  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+    name: images
+    widget: list
+    required: false
+    summary: '{{fields.image}}'
+    fields:
+    - label: Bild
+      name: image
+      widget: image
+      choose_url: false
+    - label: Bildunterschrift (Deutsch)
+      name: caption
+      widget: string
+      required: false
+    - label: Bildunterschrift (Português)
+      name: caption_pt
+      widget: string
+      required: false
+    - label: Fotonachweis
+      name: credit
+      widget: string
+      required: false
+- name: verschiedenes
+  label: Verschiedenes
+  label_singular: Verschiedenes
+  folder: src/content/verschiedenes
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: title
+  summary: '{{title}}'
+  description: ''
+  fields:
+  - label: Titel
+    name: title
+    widget: string
+  - label: Titel (Português, nur falls abweichend)
+    name: title_pt
+    widget: string
+    required: false
+  - label: Art (Deutsch)
+    name: kind
+    widget: string
+    required: false
+    hint: z. B. Projekt, Theater
+  - label: Art (Português)
+    name: kind_pt
+    widget: string
+    required: false
+    hint: z. B. Projekt, Theater
+  - label: Jahr
+    name: year
+    widget: string
+    required: false
+    hint: optional
+  - label: Text (Deutsch)
+    name: text
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Text (Português)
+    name: text_pt
+    widget: markdown
+    required: false
+    buttons:
+    - bold
+    - italic
+    - link
+    editor_components: []
+    modes:
+    - rich_text
+  - label: Links
+    name: links
+    widget: list
+    required: false
+    summary: '{{fields.label}}'
+    fields:
+    - label: Art
+      name: label
+      widget: select
+      options:
+      - label: Info
+        value: info
+      - label: Trailer
+        value: trailer
+      - label: Stream / Ansehen
+        value: stream
+      - label: Webseite
+        value: web
+      - label: Hören
+        value: listen
+      - label: Live-Mitschnitt
+        value: live
+      - label: Web-Archiv
+        value: archive
+    - label: Adresse (URL)
+      name: url
+      widget: string
+  - label: Video-Einbettung (Vimeo- oder YouTube-Adresse)
+    name: video
+    widget: string
+    required: false
+    hint: Wird erst nach Klick des Besuchers geladen (kein Tracking vorab).
+  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+    name: images
+    widget: list
+    required: false
+    summary: '{{fields.image}}'
+    fields:
+    - label: Bild
+      name: image
+      widget: image
+      choose_url: false
+    - label: Bildunterschrift (Deutsch)
+      name: caption
+      widget: string
+      required: false
+    - label: Bildunterschrift (Português)
+      name: caption_pt
+      widget: string
+      required: false
+    - label: Fotonachweis
+      name: credit
+      widget: string
+      required: false
+- name: reihenfolge
+  label: Reihenfolge
+  files:
+  - label: Reihenfolge Text
+    name: order_text
+    file: src/_data/order/text.json
+    fields:
+    - label: Einträge – zum Sortieren am Griff ziehen
+      name: items
+      widget: list
+      allow_add: true
+      field:
+        label: Eintrag
+        name: slug
+        widget: relation
+        collection: text
+        search_fields:
+        - title
+        value_field: '{{slug}}'
+        display_fields:
+        - title
+  - label: Reihenfolge Weitere Veröffentlichungen
+    name: order_weitere
+    file: src/_data/order/weitere.json
+    fields:
+    - label: Einträge – zum Sortieren am Griff ziehen
+      name: items
+      widget: list
+      allow_add: true
+      field:
+        label: Eintrag
+        name: slug
+        widget: relation
+        collection: weitere
+        search_fields:
+        - title
+        value_field: '{{slug}}'
+        display_fields:
+        - title
+  - label: Reihenfolge Übersetzungen
+    name: order_uebersetzungen
+    file: src/_data/order/uebersetzungen.json
+    fields:
+    - label: Einträge – zum Sortieren am Griff ziehen
+      name: items
+      widget: list
+      allow_add: true
+      field:
+        label: Eintrag
+        name: slug
+        widget: relation
+        collection: uebersetzungen
+        search_fields:
+        - title
+        value_field: '{{slug}}'
+        display_fields:
+        - title
+  - label: Reihenfolge Film
+    name: order_film
+    file: src/_data/order/film.json
+    fields:
+    - label: Einträge – zum Sortieren am Griff ziehen
+      name: items
+      widget: list
+      allow_add: true
+      field:
+        label: Eintrag
+        name: slug
+        widget: relation
+        collection: film
+        search_fields:
+        - title
+        value_field: '{{slug}}'
+        display_fields:
+        - title
+  - label: Reihenfolge Sound
+    name: order_sound
+    file: src/_data/order/sound.json
+    fields:
+    - label: Einträge – zum Sortieren am Griff ziehen
+      name: items
+      widget: list
+      allow_add: true
+      field:
+        label: Eintrag
+        name: slug
+        widget: relation
+        collection: sound
+        search_fields:
+        - title
+        value_field: '{{slug}}'
+        display_fields:
+        - title
+  - label: Reihenfolge Verschiedenes
+    name: order_verschiedenes
+    file: src/_data/order/verschiedenes.json
+    fields:
+    - label: Einträge – zum Sortieren am Griff ziehen
+      name: items
+      widget: list
+      allow_add: true
+      field:
+        label: Eintrag
+        name: slug
+        widget: relation
+        collection: verschiedenes
+        search_fields:
+        - title
+        value_field: '{{slug}}'
+        display_fields:
+        - title
+- name: seiten
+  label: Seiten
+  files:
+  - label: Über
+    name: about
+    file: src/_data/texts/about.json
+    fields:
+    - label: Text (Deutsch)
+      name: text
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+    - label: Text (Português)
+      name: text_pt
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+  - label: Kontakt
+    name: contact
+    file: src/_data/texts/contact.json
+    fields:
+    - label: E-Mail-Adresse
+      name: email
+      widget: string
+      required: false
+    - label: Text (Deutsch)
+      name: text
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+    - label: Text (Português)
+      name: text_pt
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+  - label: Impressum
+    name: imprint
+    file: src/_data/texts/imprint.json
+    fields:
+    - label: Text (Deutsch)
+      name: text
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+    - label: Text (Português)
+      name: text_pt
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+  - label: Datenschutz
+    name: privacy
+    file: src/_data/texts/privacy.json
+    fields:
+    - label: Text (Deutsch)
+      name: text
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+    - label: Text (Português)
+      name: text_pt
+      widget: markdown
+      required: false
+      buttons:
+      - bold
+      - italic
+      - link
+      editor_components: []
+      modes:
+      - rich_text
+  - label: Startseite
+    name: home
+    file: src/_data/texts/home.json
+    fields:
+    - label: Bildbeschreibung (Deutsch)
+      name: alt
+      widget: string
+      required: false
+    - label: Bildbeschreibung (Português)
+      name: alt_pt
+      widget: string
+      required: false
+    - label: Bildnachweis
+      name: credit
+      widget: string
+      required: false

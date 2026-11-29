@@ -1,0 +1,24 @@
+<main id="main" class="layout">
+  <aside>{% include "tabnav.njk" %}</aside>
+  <section class="content">
+    <h1 class="sr">{{ p.title }}</h1>
+    <ul class="grid">
+    {%- for e in p.items %}
+      <li>
+        <a class="card" href="{{ e.url }}">
+          {%- if e.images and e.images.length %}{% cover e.images[0].image, e.title %}{% else %}<span class="ph"></span>{% endif %}
+          <span class="cap"><span class="ct">{{ e.title | typo }}</span><span class="yr">{{ e.year }}</span></span>
+          {%- if e.kind %}<span class="kd">{{ e.kind | typo }}</span>{% endif %}
+        </a>
+      </li>
+    {%- endfor %}
+    </ul>
+    {% if p.tab == 'text' %}
+    <ul class="sublinks">
+      {%- for key, s in site.subs %}
+      <li><a href="{{ pre }}/{{ site.tabs[0][lang].slug }}/{{ s[lang].slug }}/">{{ s[lang].label }} →</a></li>
+      {%- endfor %}
+    </ul>
+    {% endif %}
+  </section>
+</main>

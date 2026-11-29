@@ -1,0 +1,49 @@
+{%- set e = p.entry -%}
+{%- set tabEntry = site.tabByKey[p.tab] -%}
+{%- if p.sub -%}{%- set backUrl = pre + '/' + tabEntry[lang].slug + '/' + site.subs[p.sub][lang].slug + '/' -%}{%- set backLabel = site.subs[p.sub][lang].label -%}
+{%- else -%}{%- set backUrl = pre + '/' + tabEntry[lang].slug + '/' -%}{%- set backLabel = tabEntry[lang].label -%}{%- endif -%}
+<main id="main" class="layout">
+  <aside>{% include "tabnav.njk" %}</aside>
+  <section class="content">
+    <a class="back" href="{{ backUrl }}">← {{ backLabel }}</a>
+    <div class="detail">
+      <div class="info">
+        <h1>{{ e.title | typo }}</h1>
+        <p class="meta">
+        {%- if p.tab == 'film' -%}
+          {{ e.country }} {{ e.year }}<br>{{ e.kind }}{% if e.format %}, {{ e.format }}{% endif %}{% if e.role %}<br>{{ e.role }}{% endif %}
+        {%- elif p.sub == 'uebersetzungen' -%}
+          {{ e.year }}{% if e.author %}<br>{{ ui.by }} {{ e.author }}{% if e.original_title %} · {{ ui.original }}: {{ e.original_title }}{% endif %}{% endif %}{% if e.kind %}<br>{{ e.kind }}{% endif %}<br>{{ ui.translation }}: {{ e.direction }}{% if e.collab %} ({{ e.collab }}){% endif %}{% if e.publisher %}<br>{{ e.publisher }}{% endif %}
+        {%- elif p.tab == 'text' -%}
+          {{ e.year }}{% if e.kind %}<br>{{ e.kind }}{% endif %}{% if e.publisher %}<br>{{ e.publisher }}{% endif %}
+        {%- elif p.tab == 'sound' -%}
+          {{ e.year }}
+        {%- else -%}
+          {{ e.kind }}{% if e.year %} · {{ e.year }}{% endif %}
+        {%- endif -%}
+        </p>
+        <div class="prose">{{ e.text | typo | md | safe }}</div>
+        {% if e.quotes and e.quotes.length %}
+        {%- for q in e.quotes %}
+        <blockquote><p>{% if lang == 'pt' %}«{% else %}»{% endif %}{{ q.text }}{% if lang == 'pt' %}»{% else %}«{% endif %}</p><footer>{{ q.source }}</footer></blockquote>
+        {%- endfor %}
+        {% endif %}
+        {% if e.credits %}<div class="prose credits">{{ e.credits | typo | md | safe }}</div>{% endif %}
+        {% if e.links and e.links.length %}
+        <ul class="links">
+        {%- for l in e.links %}<li><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ site.linkLabels[l.label][lang] or l.label }} ↗</a></li>{%- endfor %}
+        </ul>
+        {% endif %}
+      </div>
+      <div class="media">
+        {%- set embed = e.video | embedUrl -%}
+        {% if embed %}
+        <div class="video" data-embed="{{ embed }}" data-host="{{ embed | hostOf }}"><button type="button">▶ {{ ui.videoLoad }}<small>{{ ui.videoNote | replace('{host}', embed | hostOf) }}</small></button></div>
+        {% endif %}
+        {%- for im in e.images %}
+        {% figure im.image, im.caption, im.credit, ui.photo, loop.first %}
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+</main>

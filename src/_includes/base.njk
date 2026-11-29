@@ -1,0 +1,43 @@
+{%- set lang = p.lang -%}
+{%- set ui = site.ui[lang] -%}
+{%- set pre = '/pt' if lang == 'pt' else '' -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if p.type != 'home' and p.title %}{{ p.title }} · {% endif %}Mário Gomes</title>
+<meta name="description" content="{% if lang == 'pt' %}Mário Gomes – autor, tradutor, cineasta e artista sonoro.{% else %}Mário Gomes – Autor, Übersetzer, Filmemacher und Soundkünstler.{% endif %}">
+{% if p.type != 'notfound' %}
+<link rel="alternate" hreflang="de" href="{{ site.url }}{{ p.url if lang == 'de' else p.alt }}">
+<link rel="alternate" hreflang="pt" href="{{ site.url }}{{ p.url if lang == 'pt' else p.alt }}">
+{% endif %}
+<link rel="preload" href="/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/site.js" defer></script>
+</head>
+<body data-tab="{{ p.tab }}" class="type-{{ p.type }}">
+<a class="skip" href="#main">{{ ui.skip }}</a>
+<header class="hd">
+  <a class="name" href="{{ pre }}/">Mário Gomes</a>
+  <nav class="hd-group" aria-label="Info">
+    <a href="{{ pre }}/{{ site.pages.about[lang].slug }}/"{% if p.page == 'about' %} aria-current="page"{% endif %}>{{ site.pages.about[lang].label }}</a>
+    <span aria-hidden="true">|</span>
+    <a href="{{ pre }}/{{ site.pages.contact[lang].slug }}/"{% if p.page == 'contact' %} aria-current="page"{% endif %}>{{ site.pages.contact[lang].label }}</a>
+  </nav>
+  <nav class="hd-group" aria-label="{{ ui.lang }}">
+    <a href="{{ p.url if lang == 'de' else p.alt }}" hreflang="de" lang="de"{% if lang == 'de' %} aria-current="true"{% endif %}>DE</a>
+    <span aria-hidden="true">|</span>
+    <a href="{{ p.url if lang == 'pt' else p.alt }}" hreflang="pt" lang="pt"{% if lang == 'pt' %} aria-current="true"{% endif %}>PT</a>
+  </nav>
+</header>
+{{ content | safe }}
+{% if p.type != 'home' %}
+<footer class="ft">
+  <a href="{{ pre }}/{{ site.pages.imprint[lang].slug }}/">{{ site.pages.imprint[lang].label }}</a>
+  <span aria-hidden="true">|</span>
+  <a href="{{ pre }}/{{ site.pages.privacy[lang].slug }}/">{{ site.pages.privacy[lang].label }}</a>
+</footer>
+{% endif %}
+</body>
+</html>

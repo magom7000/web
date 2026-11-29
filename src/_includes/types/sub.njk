@@ -1,0 +1,28 @@
+<main id="main" class="layout">
+  <aside>{% include "tabnav.njk" %}</aside>
+  <section class="content">
+    <a class="back" href="{{ pre }}/{{ site.tabs[0][lang].slug }}/">← {{ site.tabs[0][lang].label }}</a>
+    <h1 class="page-h">{{ p.title }}</h1>
+    {% if p.sub == 'weitere' %}
+    <ul class="biblio">
+      {%- for e in p.items %}
+      <li><span class="y">{{ e.year }}</span><div class="prose">{{ e.text | typo | md | safe }}</div></li>
+      {%- endfor %}
+    </ul>
+    {% else %}
+    <ul class="biblio trans">
+      {%- for e in p.items %}
+      <li>
+        <span class="y">{{ e.year }}</span>
+        <div class="prose">
+          <p><strong>{% if e.url %}<a href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</strong><br>
+          {%- if e.author %}{{ ui.by }} {{ e.author }}{% if e.original_title %} · {{ ui.original }}: {{ e.original_title }}{% endif %}<br>{% endif -%}
+          {%- if e.kind %}{{ e.kind }}<br>{% endif -%}
+          {{ ui.translation }}: {{ e.direction }}{% if e.collab %} ({{ e.collab }}){% endif %}{% if e.publisher %}<br>{{ e.publisher }}{% endif %}{% if e.text %}<br><em>{{ e.text }}</em>{% endif %}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+    {% endif %}
+  </section>
+</main>

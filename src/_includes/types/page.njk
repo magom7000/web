@@ -1,0 +1,6 @@
+{%- set t = texts[p.page] | localize(lang) -%}
+<main id="main" class="plain">
+  <h1 class="page-h">{{ p.title }}</h1>
+  {% if p.page == 'contact' and t.email %}<p class="big"><a href="mailto:{{ t.email }}">{{ t.email }}</a></p>{% endif %}
+  <div class="prose big">{{ t.text | md | safe }}</div>
+</main>

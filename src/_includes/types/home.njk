@@ -1,0 +1,14 @@
+{%- set h = texts.home | localize(lang) -%}
+<main id="main" class="home">
+  <figure class="home-fig">
+    {% hero "/images/site/landing.jpg", h.alt %}
+    <nav class="home-tabs" aria-label="Menu">
+      <ul class="tabs">
+      {%- for t in site.tabs %}
+        <li><a href="{{ pre }}/{{ t[lang].slug }}/">{{ t[lang].label }}</a></li>
+      {%- endfor %}
+      </ul>
+    </nav>
+    {% if h.credit %}<figcaption class="sr">{{ h.credit }}</figcaption>{% endif %}
+  </figure>
+</main>

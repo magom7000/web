@@ -1,0 +1,20 @@
+---
+title: Tolstoi
+year: '2013'
+text: |-
+  Noise und Field-Recordings.
+
+  Mit Nuno Carrilho und Jack Wendy.
+
+  Single.
+text_pt: |-
+  Noise e field recordings.
+
+  Com Nuno Carrilho e Jack Wendy.
+
+  Single.
+images:
+- image: /images/sound/tolstoi/tolstoi_01.jpg
+  caption: ''
+  credit: ''
+---

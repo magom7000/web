@@ -1,0 +1,5 @@
+<ul class="tabs">
+{%- for t in site.tabs %}
+  <li><a href="{{ pre }}/{{ t[lang].slug }}/"{% if p.tab == t.key %} aria-current="page"{% endif %}>{{ t[lang].label }}</a></li>
+{%- endfor %}
+</ul>

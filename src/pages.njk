@@ -1,0 +1,13 @@
+---
+pagination:
+  data: collections.sitePages
+  size: 1
+  alias: p
+permalink: "{% if p.file %}{{ p.file }}{% else %}{{ p.url }}index.html{% endif %}"
+eleventyExcludeFromCollections: true
+layout: base.njk
+---
+{%- set lang = p.lang -%}
+{%- set ui = site.ui[lang] -%}
+{%- set pre = '/pt' if lang == 'pt' else '' -%}
+{% include "types/" + p.type + ".njk" %}
