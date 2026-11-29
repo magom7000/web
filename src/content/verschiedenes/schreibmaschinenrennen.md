@@ -8,17 +8,17 @@ text_pt: 'O formato das corridas e maratonas de máquinas de escrever foi realiz
 images:
 - image: /images/verschiedenes/schreibmaschinenrennen/schreibmaschinenrennen_01.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/schreibmaschinenrennen/schreibmaschinenrennen_02.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/schreibmaschinenrennen/schreibmaschinenrennen_03.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/schreibmaschinenrennen/schreibmaschinenrennen_04.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/schreibmaschinenrennen/schreibmaschinenrennen_05.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 ---

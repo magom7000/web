@@ -8,49 +8,49 @@ links:
 - label: archive
   url: https://www.latinalesur.org/landing/
 images:
+- image: /images/verschiedenes/latinale-sur/latinale-sur_15.jpg
+  caption: ''
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_01.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_02.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_03.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_04.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_05.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_06.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_07.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_08.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_09.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_10.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_11.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_12.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_13.jpg
   caption: ''
-  credit: Claudio Quiroz
+  credit: ''
 - image: /images/verschiedenes/latinale-sur/latinale-sur_14.jpg
-  caption: ''
-  credit: Claudio Quiroz
-- image: /images/verschiedenes/latinale-sur/latinale-sur_15.jpg
   caption: ''
   credit: ''
 ---

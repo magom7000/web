@@ -14,6 +14,9 @@ quotes:
 - text: Man wird süchtig nach diesen Figuren, die sich vervielfachen wie weiße Kaninchen, auch wenn oder gerade weil es sinnlos scheint, ihren Spuren zu folgen.
   text_pt: Fica-se viciado nestas personagens que se multiplicam como coelhos brancos, mesmo ou precisamente porque parece não fazer sentido seguir-lhes o rasto.
   source: Jutta Person, Philosophie-Magazin
+links:
+- label: publisher
+  url: https://www.diaphanes.net/titel/berge-quallen-3420
 images:
 - image: /images/text/berge-quallen/berge-quallen_01.jpg
   caption: ''

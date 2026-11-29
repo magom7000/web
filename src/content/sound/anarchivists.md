@@ -1,5 +1,5 @@
 ---
-title: FM Einheit, N. U. Unruh & The Anarchivists
+title: The Anarchivists
 year: '2016'
 text: |-
   Abschlusskonzert der Transmediale 2016 im Haus der Kulturen der Welt, Berlin.

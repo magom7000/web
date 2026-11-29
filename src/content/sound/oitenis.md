@@ -1,6 +1,7 @@
 ---
 title: The Oitenis
 year: '2024'
+cover_fit: contain
 text: |-
   Interaktive Sound-Performance mit einer Tischglocke.
 

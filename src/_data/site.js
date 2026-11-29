@@ -3,7 +3,7 @@ const tabs = [
   { key: 'text',          de: { label: 'Text',          slug: 'text' },          pt: { label: 'Texto',   slug: 'texto' } },
   { key: 'film',          de: { label: 'Film',          slug: 'film' },          pt: { label: 'Filme',   slug: 'filme' } },
   { key: 'sound',         de: { label: 'Sound',         slug: 'sound' },         pt: { label: 'Som',     slug: 'som' } },
-  { key: 'verschiedenes', de: { label: 'Verschiedenes', slug: 'verschiedenes' }, pt: { label: 'Diversos', slug: 'diversos' } },
+  { key: 'verschiedenes', de: { label: 'Sonstiges', slug: 'sonstiges' }, pt: { label: 'Diversos', slug: 'diversos' } },
 ];
 const subs = {
   weitere:        { tab: 'text', de: { label: 'Weitere Veröffentlichungen', slug: 'weitere-veroeffentlichungen' }, pt: { label: 'Outras publicações', slug: 'outras-publicacoes' } },
@@ -29,6 +29,8 @@ const linkLabels = {
   listen:  { de: 'Hören',           pt: 'Ouvir' },
   live:    { de: 'Live-Mitschnitt', pt: 'Gravação ao vivo' },
   archive: { de: 'Web-Archiv',      pt: 'Arquivo web' },
+  publisher: { de: 'Verlag',        pt: 'Editora' },
+  blog:    { de: 'Verlagsblog',     pt: 'Blogue da editora' },
 };
 const tabByKey = Object.fromEntries(tabs.map(t => [t.key, t]));
 module.exports = { tabByKey, name: 'Mário Gomes', url: 'https://mariogomes.net', tabs, subs, pages, ui, linkLabels };

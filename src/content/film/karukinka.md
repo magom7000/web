@@ -26,6 +26,7 @@ images:
   caption: ''
   credit: ''
 - image: /images/film/karukinka/karukinka_06.jpg
-  caption: ''
+  caption: Marco Ugolini mit dem von ihm designten Poster zum Film.
   credit: ''
+  caption_pt: Marco Ugolini com o cartaz do filme, desenhado por ele.
 ---

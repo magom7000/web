@@ -6,7 +6,7 @@
     {%- for e in p.items %}
       <li>
         <a class="card" href="{{ e.url }}">
-          {%- if e.images and e.images.length %}{% cover e.images[0].image, e.title %}{% else %}<span class="ph"></span>{% endif %}
+          {%- if e.images and e.images.length %}{% cover e.images[0].image, e.title, e.cover_fit %}{% else %}<span class="ph"></span>{% endif %}
           <span class="cap"><span class="ct">{{ e.title | typo }}</span><span class="yr">{{ e.year }}</span></span>
           {%- if e.kind %}<span class="kd">{{ e.kind | typo }}</span>{% endif %}
         </a>

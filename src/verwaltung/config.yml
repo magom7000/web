@@ -37,6 +37,16 @@ collections:
     widget: string
     required: false
     hint: z. B. 2025 oder 2008/2009
+  - label: Titelbild in der Übersicht
+    name: cover_fit
+    widget: select
+    required: false
+    default: ''
+    options:
+    - label: Zugeschnitten auf 4:3 (Standard)
+      value: ''
+    - label: Ganz zeigen (nicht beschneiden)
+      value: contain
   - label: Gattung (Deutsch)
     name: kind
     widget: string
@@ -119,6 +129,10 @@ collections:
         value: live
       - label: Web-Archiv
         value: archive
+      - label: Verlag
+        value: publisher
+      - label: Verlagsblog
+        value: blog
     - label: Adresse (URL)
       name: url
       widget: string
@@ -323,6 +337,16 @@ collections:
     widget: string
     required: false
     hint: z. B. 2025 oder 2008/2009
+  - label: Titelbild in der Übersicht
+    name: cover_fit
+    widget: select
+    required: false
+    default: ''
+    options:
+    - label: Zugeschnitten auf 4:3 (Standard)
+      value: ''
+    - label: Ganz zeigen (nicht beschneiden)
+      value: contain
   - label: Land (Deutsch)
     name: country
     widget: string
@@ -421,6 +445,10 @@ collections:
         value: live
       - label: Web-Archiv
         value: archive
+      - label: Verlag
+        value: publisher
+      - label: Verlagsblog
+        value: blog
     - label: Adresse (URL)
       name: url
       widget: string
@@ -476,6 +504,16 @@ collections:
     widget: string
     required: false
     hint: z. B. 2025 oder 2008/2009
+  - label: Titelbild in der Übersicht
+    name: cover_fit
+    widget: select
+    required: false
+    default: ''
+    options:
+    - label: Zugeschnitten auf 4:3 (Standard)
+      value: ''
+    - label: Ganz zeigen (nicht beschneiden)
+      value: contain
   - label: Text (Deutsch)
     name: text
     widget: markdown
@@ -522,6 +560,10 @@ collections:
         value: live
       - label: Web-Archiv
         value: archive
+      - label: Verlag
+        value: publisher
+      - label: Verlagsblog
+        value: blog
     - label: Adresse (URL)
       name: url
       widget: string
@@ -553,8 +595,8 @@ collections:
       widget: string
       required: false
 - name: verschiedenes
-  label: Verschiedenes
-  label_singular: Verschiedenes
+  label: Sonstiges
+  label_singular: Sonstiges
   folder: src/content/verschiedenes
   extension: md
   format: frontmatter
@@ -572,6 +614,16 @@ collections:
     name: title_pt
     widget: string
     required: false
+  - label: Titelbild in der Übersicht
+    name: cover_fit
+    widget: select
+    required: false
+    default: ''
+    options:
+    - label: Zugeschnitten auf 4:3 (Standard)
+      value: ''
+    - label: Ganz zeigen (nicht beschneiden)
+      value: contain
   - label: Art (Deutsch)
     name: kind
     widget: string
@@ -633,6 +685,10 @@ collections:
         value: live
       - label: Web-Archiv
         value: archive
+      - label: Verlag
+        value: publisher
+      - label: Verlagsblog
+        value: blog
     - label: Adresse (URL)
       name: url
       widget: string
@@ -756,7 +812,7 @@ collections:
         value_field: '{{slug}}'
         display_fields:
         - title
-  - label: Reihenfolge Verschiedenes
+  - label: Reihenfolge Sonstiges
     name: order_verschiedenes
     file: src/_data/order/verschiedenes.json
     fields:

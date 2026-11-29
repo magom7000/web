@@ -13,10 +13,10 @@ text_pt: Um palhaço rapta um artesão, um artesão rapta um palhaço. Batem-se 
 credits: 'In Zusammenarbeit mit Karl G. und Matze Schrecks. Kamera: Paulo Abreu. Internationale Premiere: Lausanne Underground Film Festival.'
 credits_pt: 'Em colaboração com Karl G. e Matze Schrecks. Imagem: Paulo Abreu. Estreia internacional: Lausanne Underground Film Festival.'
 images:
-- image: /images/film/caracol/caracol_01.jpg
+- image: /images/film/caracol/caracol_02.jpg
   caption: ''
   credit: ''
-- image: /images/film/caracol/caracol_02.jpg
+- image: /images/film/caracol/caracol_01.jpg
   caption: ''
   credit: ''
 - image: /images/film/caracol/caracol_03.jpg

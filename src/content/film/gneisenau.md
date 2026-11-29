@@ -16,10 +16,10 @@ links:
 - label: stream
   url: https://www.youtube.com/@gneisenau64
 images:
-- image: /images/film/gneisenau/gneisenau_01.jpg
+- image: /images/film/gneisenau/gneisenau_02.jpg
   caption: ''
   credit: ''
-- image: /images/film/gneisenau/gneisenau_02.jpg
+- image: /images/film/gneisenau/gneisenau_01.jpg
   caption: ''
   credit: ''
 - image: /images/film/gneisenau/gneisenau_03.jpg

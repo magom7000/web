@@ -20,6 +20,7 @@
 <a class="skip" href="#main">{{ ui.skip }}</a>
 <header class="hd">
   <a class="name" href="{{ pre }}/">Mário Gomes</a>
+  <div class="hd-right">
   <nav class="hd-group" aria-label="Info">
     <a href="{{ pre }}/{{ site.pages.about[lang].slug }}/"{% if p.page == 'about' %} aria-current="page"{% endif %}>{{ site.pages.about[lang].label }}</a>
     <span aria-hidden="true">|</span>
@@ -30,6 +31,7 @@
     <span aria-hidden="true">|</span>
     <a href="{{ p.url if lang == 'pt' else p.alt }}" hreflang="pt" lang="pt"{% if lang == 'pt' %} aria-current="true"{% endif %}>PT</a>
   </nav>
+  </div>
 </header>
 {{ content | safe }}
 {% if p.type != 'home' %}

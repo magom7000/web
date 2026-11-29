@@ -95,10 +95,10 @@ module.exports = function (eleventyConfig) {
   };
   const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-  eleventyConfig.addAsyncShortcode('cover', async (src, alt) => {
+  eleventyConfig.addAsyncShortcode('cover', async (src, alt, fit) => {
     const m = await meta(src, [600, 1000, 1400]);
     const l = m.jpeg[m.jpeg.length - 1];
-    return pic(m, alt, '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', false, l.height > l.width ? 'cover portrait' : 'cover');
+    return pic(m, alt, '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', false, (l.height > l.width || fit === 'contain') ? 'cover portrait' : 'cover');
   });
   eleventyConfig.addAsyncShortcode('hero', async (src, alt) => {
     const m = await meta(src, [750, 1500]);
@@ -110,7 +110,7 @@ module.exports = function (eleventyConfig) {
     const ar = (last.width / last.height).toFixed(4);
     const cap = [caption ? esc(caption) : '', credit ? `${esc(photoWord)}: ${esc(credit)}` : ''].filter(Boolean).join(' ');
     const big = (m.webp[m.webp.length - 1] || last).url;
-    return `<figure style="--ar:${ar}"><a href="${big}" data-lightbox data-caption="${esc(cap)}">${pic(m, caption || '', '(max-width: 700px) 100vw, 640px', eager, '')}</a>${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
+    return `<figure><a href="${big}" data-lightbox data-caption="${esc(cap)}">${pic(m, caption || '', '(max-width: 700px) 100vw, 600px', eager, '')}</a>${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
   });
 
   // ---- one flat list of all pages in both languages ----

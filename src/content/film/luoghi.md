@@ -16,9 +16,6 @@ links:
 - label: web
   url: https://www.virnothefilm.com
 images:
-- image: /images/film/luoghi/luoghi_01.jpg
-  caption: ''
-  credit: ''
 - image: /images/film/luoghi/luoghi_02.jpg
   caption: ''
   credit: ''
@@ -26,6 +23,9 @@ images:
   caption: ''
   credit: ''
 - image: /images/film/luoghi/luoghi_04.jpg
+  caption: ''
+  credit: ''
+- image: /images/film/luoghi/luoghi_01.jpg
   caption: ''
   credit: ''
 ---

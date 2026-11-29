@@ -14,6 +14,9 @@ quotes:
 - text: Ein Albtraum, der bei allem nebulösen Horror sprachlich derart hinreißend, entschieden verspielt und voll von defätistischem Humor ist, dass man daraus so schnell nicht wieder erwachen will.
   text_pt: Um pesadelo que, apesar de todo o horror nebuloso, é tão deslumbrante na linguagem, decididamente brincalhão e cheio de humor derrotista que não apetece acordar tão cedo.
   source: Marianna Lieder, Die Welt
+links:
+- label: publisher
+  url: https://www.diaphanes.net/titel/wasserball-7702
 images:
 - image: /images/text/wasserball/wasserball_01.jpg
   caption: ''

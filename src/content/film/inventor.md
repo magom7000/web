@@ -16,13 +16,13 @@ links:
 - label: info
   url: https://www.bandoaparte.net/documentary#film=inventorpampas
 images:
-- image: /images/film/inventor/inventor_01.jpg
-  caption: ''
-  credit: ''
 - image: /images/film/inventor/inventor_02.jpg
   caption: ''
   credit: ''
 - image: /images/film/inventor/inventor_03.jpg
+  caption: ''
+  credit: ''
+- image: /images/film/inventor/inventor_01.jpg
   caption: ''
   credit: ''
 ---
