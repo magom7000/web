@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Wasserballsimulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Wasserballsimulator</h1>
+
+    <table>
+        <tr><th colspan="3"><h2>Spielstand</h2></th></tr>
+        <tr><th><h2>Team A</h2></th><th></th><th><h2>Team B</h2></th></tr>
+        <tr><td><span id="score-A">0</span></td><td>:</td><td><span id="score-B">0</span></td></tr>
+    </table>
+
+    <div class="input-container">
+        <label for="guessed-word">Geben Sie ein Wort ein:</label>
+        <input type="text" id="guessed-word" required>
+        <button id="guess-button">Angriff</button>
+        <button id="reset-button">Neustart</button>
+    </div>
+
+    <h1 id="result"></h1>
+
+    <p class="back"><a href="/text/">&larr; mariogomes.net</a></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

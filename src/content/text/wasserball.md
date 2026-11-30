@@ -17,6 +17,8 @@ quotes:
 links:
 - label: publisher
   url: https://www.diaphanes.net/titel/wasserball-7702
+- label: game
+  url: /wasserballsimulator/
 images:
 - image: /images/text/wasserball/wasserball_01.jpg
   caption: ''

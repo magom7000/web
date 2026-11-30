@@ -29,6 +29,7 @@ const linkLabels = {
   listen:  { de: 'Hören',           pt: 'Ouvir' },
   live:    { de: 'Live-Mitschnitt', pt: 'Gravação ao vivo' },
   archive: { de: 'Web-Archiv',      pt: 'Arquivo web' },
+  game: { de: 'Wasserballsimulator', pt: 'Wasserballsimulator' },
   publisher: { de: 'Verlag',        pt: 'Editora' },
   blog:    { de: 'Verlagsblog',     pt: 'Blogue da editora' },
 };

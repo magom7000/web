@@ -135,6 +135,8 @@ collections:
         value: publisher
       - label: Verlagsblog
         value: blog
+      - label: Wasserballsimulator
+        value: game
     - label: Adresse (URL)
       name: url
       widget: string
@@ -519,6 +521,8 @@ collections:
         value: publisher
       - label: Verlagsblog
         value: blog
+      - label: Wasserballsimulator
+        value: game
     - label: Adresse (URL)
       name: url
       widget: string
@@ -658,6 +662,8 @@ collections:
         value: publisher
       - label: Verlagsblog
         value: blog
+      - label: Wasserballsimulator
+        value: game
     - label: Adresse (URL)
       name: url
       widget: string
@@ -807,6 +813,8 @@ collections:
         value: publisher
       - label: Verlagsblog
         value: blog
+      - label: Wasserballsimulator
+        value: game
     - label: Adresse (URL)
       name: url
       widget: string

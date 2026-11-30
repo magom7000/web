@@ -1,0 +1,62 @@
+body {
+    margin: 20px;
+    background-color: #000000;
+    font-family: 'Commodore 64 Pixelized', 'Courier New', monospace;
+    text-align: left;
+    line-height: 2;
+    color: bisque;
+}
+
+.input-container {
+    margin: 75px;
+    color: bisque;
+}
+
+input[type="text"] {
+    padding: 5px;
+    width: 300px;
+    font-family: 'Commodore 64 Pixelized', 'Courier New', monospace;
+    font-size: medium;
+    background-color: bisque;
+    color: blue;
+    border-color: bisque;
+}
+
+p {
+    text-align: left;
+    padding-left: 75px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+button {
+    padding: 5px 10px;
+    font-family: 'Commodore 64 Pixelized', 'Courier New', monospace;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: default;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+table {
+    width: 80%;
+    border-style: dotted;
+    border-width: 5px;
+    border-color: bisque;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+td {
+    font-size: xxx-large;
+    color: bisque;
+}
+.back { padding-left: 75px; font-size: small; }
+.back a { color: bisque; }
