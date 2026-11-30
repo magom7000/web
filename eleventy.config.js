@@ -48,7 +48,7 @@ const yearKey = y => parseInt(String(y || '0').slice(-4), 10) || 0;
 function entriesFor(api, tag) {
   const list = api.getFilteredByTag(tag).map(i => ({ slug: i.fileSlug, ...i.data }));
   const order = readOrder(tag);
-  const idx = s => { const n = order.indexOf(s); return n === -1 ? 9999 : n; };
+  const idx = s => { const n = order.indexOf(s); return n === -1 ? -1 : n; };
   return list.sort((a, b) => idx(a.slug) - idx(b.slug) || yearKey(b.year) - yearKey(a.year) || String(a.title).localeCompare(String(b.title)));
 }
 
@@ -60,8 +60,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.setServerOptions({ watch: ['src/css/**', 'src/js/**'] });
   eleventyConfig.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js' });
   eleventyConfig.addPassthroughCopy({ 'node_modules/@fontsource/hanken-grotesk/files/hanken-grotesk-latin-{300,400,500,600}-normal.woff2': 'fonts' });
-  eleventyConfig.addPassthroughCopy({ 'node_modules/decap-cms/dist/*decap-cms.js': 'verwaltung/decap' });
-  eleventyConfig.addPassthroughCopy({ 'src/verwaltung': 'verwaltung' });
+  eleventyConfig.addPassthroughCopy({ 'node_modules/decap-cms/dist/*decap-cms.js': 'admin/decap' });
+  eleventyConfig.addPassthroughCopy({ 'src/admin': 'admin' });
   eleventyConfig.addPassthroughCopy({ 'src/static': '/' }, { dot: true });
   eleventyConfig.addPassthroughCopy({ 'src/images/uploads': 'images/uploads' });
   eleventyConfig.ignores.add('src/images/**');
