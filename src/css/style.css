@@ -97,7 +97,7 @@ figure img{width:min(var(--imgw),100%);height:auto}
 figcaption{width:0;min-width:100%;font-size:12px;line-height:1.4;margin-top:6px}
 
 /* book cover: small, beside the info text */
-.bookcover{float:right;width:150px;margin:4px 0 12px 22px;display:flex;flex-direction:column;gap:12px}
+.bookcover{float:right;width:230px;margin:4px 0 12px 22px;display:flex;flex-direction:column;gap:12px}
 .bookcover figure{width:100%}
 .bookcover figure img{width:100%}
 .info::after{content:"";display:block;clear:both}
