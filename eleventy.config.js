@@ -5,6 +5,18 @@ const MarkdownIt = require('markdown-it');
 const site = require('./src/_data/site.js');
 
 const md = new MarkdownIt({ html: false, linkify: true, typographer: false });
+// bare URLs in the text are shown as a short "Link" (the arrow is added by CSS)
+md.core.ruler.after('linkify', 'short_urls', state => {
+  for (const blk of state.tokens) {
+    if (blk.type !== 'inline' || !blk.children) continue;
+    let href = null;
+    for (const t of blk.children) {
+      if (t.type === 'link_open') href = t.attrGet('href');
+      else if (t.type === 'link_close') href = null;
+      else if (href && t.type === 'text' && t.content.replace(/^https?:\/\//, '') === href.replace(/^https?:\/\//, '')) t.content = 'Link';
+    }
+  }
+});
 const defaultLink = md.renderer.rules.link_open || ((t, i, o, e, s) => s.renderToken(t, i, o));
 md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
   const href = tokens[idx].attrGet('href') || '';

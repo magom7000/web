@@ -79,6 +79,7 @@ h1{margin:0 0 10px;font-size:34px;line-height:1.1;letter-spacing:-.03em;font-wei
 .meta{margin:0 0 24px;font-size:14px;line-height:1.55}
 .prose{font-size:16px;line-height:1.6;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 .prose a{overflow-wrap:anywhere}
+.prose a[target="_blank"]::after{content:" ↗";display:inline-block;text-decoration:none}
 .prose p{margin:0 0 1em}
 .prose.credits{font-size:14px;margin-top:24px}
 .prose.big{font-size:19px;line-height:1.55}
