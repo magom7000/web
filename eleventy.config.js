@@ -75,7 +75,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ 'node_modules/decap-cms/dist/*decap-cms.js': 'admin/decap' });
   eleventyConfig.addPassthroughCopy({ 'src/admin': 'admin' });
   eleventyConfig.addPassthroughCopy({ 'src/static': '/' }, { dot: true });
-  eleventyConfig.addPassthroughCopy({ 'src/images/uploads': 'images/uploads' });
+  eleventyConfig.addPassthroughCopy({ 'src/images': 'images' });
   eleventyConfig.ignores.add('src/images/**');
 
   eleventyConfig.addFilter('md', s => (s ? md.render(String(s)) : ''));

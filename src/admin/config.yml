@@ -37,6 +37,16 @@ collections:
     widget: string
     required: false
     hint: z. B. 2025 oder 2008/2009
+  - label: Referenzfoto (Übersicht + Detailseite rechts)
+    name: ref_image
+    widget: image
+    required: false
+    choose_url: false
+    hint: Foto des Buches/der Publikation. Erscheint in der Übersicht und groß auf der Detailseite.
+  - label: Fotonachweis Referenzfoto
+    name: ref_credit
+    widget: string
+    required: false
   - label: Titelbild in der Übersicht
     name: cover_fit
     widget: select
@@ -140,7 +150,7 @@ collections:
     - label: Adresse (URL)
       name: url
       widget: string
-  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+  - label: Buchcover (erscheint klein neben dem Info-Text; ohne Referenzfoto auch in der Übersicht)
     name: images
     widget: list
     required: false
@@ -150,14 +160,6 @@ collections:
       name: image
       widget: image
       choose_url: false
-    - label: Bildunterschrift (Deutsch)
-      name: caption
-      widget: string
-      required: false
-    - label: Bildunterschrift (Português)
-      name: caption_pt
-      widget: string
-      required: false
     - label: Fotonachweis
       name: credit
       widget: string
@@ -272,6 +274,16 @@ collections:
     widget: string
     required: false
     hint: z. B. 2025 oder 2008/2009
+  - label: Referenzfoto (Übersicht + Detailseite rechts)
+    name: ref_image
+    widget: image
+    required: false
+    choose_url: false
+    hint: Foto des Buches/der Publikation. Erscheint in der Übersicht und groß auf der Detailseite.
+  - label: Fotonachweis Referenzfoto
+    name: ref_credit
+    widget: string
+    required: false
   - label: Autor/in des Originals
     name: author
     widget: string
@@ -338,7 +350,7 @@ collections:
     editor_components: []
     modes:
     - rich_text
-  - label: Bilder (erstes Bild = Titelbild; Reihenfolge per Ziehen ändern)
+  - label: Buchcover (erscheint klein neben dem Info-Text; ohne Referenzfoto auch in der Übersicht)
     name: images
     widget: list
     required: false
@@ -348,14 +360,6 @@ collections:
       name: image
       widget: image
       choose_url: false
-    - label: Bildunterschrift (Deutsch)
-      name: caption
-      widget: string
-      required: false
-    - label: Bildunterschrift (Português)
-      name: caption_pt
-      widget: string
-      required: false
     - label: Fotonachweis
       name: credit
       widget: string

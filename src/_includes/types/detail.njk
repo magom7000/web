@@ -9,6 +9,11 @@
     <div class="detail">
       <div class="info">
         <h1>{{ e.title | typo }}</h1>
+        {% if p.tab == 'text' and e.images and e.images.length %}
+        <div class="bookcover">
+        {%- for im in e.images %}{% figure im.image, '', im.credit, ui.photo, false %}{%- endfor %}
+        </div>
+        {% endif %}
         <p class="meta">
         {%- if p.tab == 'film' -%}
           {{ e.country }} {{ e.year }}<br>{{ e.kind }}{% if e.format %}, {{ e.format }}{% endif %}{% if e.role %}<br>{{ e.role }}{% endif %}
@@ -40,9 +45,13 @@
         {% if embed %}
         <div class="video" data-embed="{{ embed }}" data-host="{{ embed | hostOf }}"><button type="button">▶ {{ ui.videoLoad }}<small>{{ ui.videoNote | replace('{host}', embed | hostOf) }}</small></button></div>
         {% endif %}
+        {% if p.tab == 'text' %}
+        {% if e.ref_image %}{% figure e.ref_image, '', e.ref_credit, ui.photo, true %}{% endif %}
+        {% else %}
         {%- for im in e.images %}
         {% figure im.image, im.caption, im.credit, ui.photo, loop.first %}
         {%- endfor %}
+        {% endif %}
       </div>
     </div>
   </section>
