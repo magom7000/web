@@ -7,7 +7,7 @@
 /* --bg Hintergrund · --fg Schrift · --ph Bilderrahmen (Fläche hinter den Titelbildern) */
 :root{--bg:#fff;--fg:#000;--ph:#c2c2c2;--rule:rgba(0,0,0,.25);--imgw:600px}
 body[data-tab="film"]{--bg:#000;--fg:#fff;--ph:#2b2b2b;--rule:rgba(255,255,255,.3)}
-body[data-tab="sound"]{--bg:#9c2a3b;--fg:#fff;--ph:#7c1f2e;--rule:rgba(255,255,255,.35)}
+body[data-tab="sound"]{--bg:#e33b68;--fg:#fff;--ph:#b92f55;--rule:rgba(255,255,255,.35)}
 body[data-tab="verschiedenes"]{--bg:#f3ee99;--fg:#000;--ph:#e0d977;--rule:rgba(0,0,0,.3)}
 body.type-home{--bg:#000;--fg:#fff}
 /* leichtes Rauschen auf den Bilderrahmen (wie beim Hauptfoto) */
