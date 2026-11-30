@@ -1,18 +1,9 @@
 ---
 title: Tolstoi | Vol. 7
 year: "2013"
-text: |-
-  Noise und Field-Recordings.
-
-  Mit Nuno Carrilho und Jack Wendy.
-
-  Single.
-text_pt: |-
-  Noise e field recordings.
-
-  Com Nuno Carrilho e Jack Wendy.
-
-  Single.
+text: Ambient Noise auf der Grundlage von Field-Recordings. Mit Nuno Carrilho
+  und Jack Wendy.
+text_pt: Noise ambiente a partir de gravações de campo. Com Nuno Carrilho e Jack Wendy.
 links:
   - label: listen
     url: https://drtolstoi.bandcamp.com/album/vol-7
