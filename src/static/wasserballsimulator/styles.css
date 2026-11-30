@@ -1,3 +1,5 @@
+@font-face { font-family: 'Commodore 64 Pixelized'; src: url('c64.woff') format('woff'); font-display: swap; }
+
 body {
     margin: 20px;
     background-color: #000000;

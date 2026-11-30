@@ -34,12 +34,5 @@
   </div>
 </header>
 {{ content | safe }}
-{% if p.type != 'home' %}
-<footer class="ft">
-  <a href="{{ pre }}/{{ site.pages.imprint[lang].slug }}/">{{ site.pages.imprint[lang].label }}</a>
-  <span aria-hidden="true">|</span>
-  <a href="{{ pre }}/{{ site.pages.privacy[lang].slug }}/">{{ site.pages.privacy[lang].label }}</a>
-</footer>
-{% endif %}
 </body>
 </html>

@@ -113,7 +113,11 @@ figcaption{width:0;min-width:100%;font-size:12px;line-height:1.4;margin-top:6px}
 /* plain pages */
 .plain{flex:1;padding:96px 40px 64px;max-width:880px}
 
-/* footer */
+/* legal links (Über / Kontakt) */
+.legal{margin-top:48px;font-size:13px}
+.legal a{text-decoration:none}.legal a:hover{text-decoration:underline}
+.legal span{margin:0 6px}
+/* footer (unused) */
 .ft{display:flex;gap:12px;padding:0 40px 32px;font-size:13px}
 .ft a{text-decoration:none}.ft a:hover{text-decoration:underline}
 

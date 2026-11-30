@@ -3,4 +3,7 @@
   <h1 class="page-h">{{ p.title }}</h1>
   {% if p.page == 'contact' and t.email %}<p class="big"><a href="mailto:{{ t.email }}">{{ t.email }}</a></p>{% endif %}
   <div class="prose big">{{ t.text | md | safe }}</div>
+  {% if p.page == 'about' or p.page == 'contact' %}
+  <p class="legal"><a href="{{ pre }}/{{ site.pages.imprint[lang].slug }}/">{{ site.pages.imprint[lang].label }}</a> <span aria-hidden="true">|</span> <a href="{{ pre }}/{{ site.pages.privacy[lang].slug }}/">{{ site.pages.privacy[lang].label }}</a></p>
+  {% endif %}
 </main>
