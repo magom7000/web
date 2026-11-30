@@ -930,35 +930,9 @@ collections:
       editor_components: []
       modes:
       - rich_text
-  - label: Impressum
+  - label: Impressum & Datenschutz
     name: imprint
     file: src/_data/texts/imprint.json
-    fields:
-    - label: Text (Deutsch)
-      name: text
-      widget: markdown
-      required: false
-      buttons:
-      - bold
-      - italic
-      - link
-      editor_components: []
-      modes:
-      - rich_text
-    - label: Text (Português)
-      name: text_pt
-      widget: markdown
-      required: false
-      buttons:
-      - bold
-      - italic
-      - link
-      editor_components: []
-      modes:
-      - rich_text
-  - label: Datenschutz
-    name: privacy
-    file: src/_data/texts/privacy.json
     fields:
     - label: Text (Deutsch)
       name: text

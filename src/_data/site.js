@@ -12,8 +12,7 @@ const subs = {
 const pages = {
   about:   { de: { label: 'Über',      slug: 'ueber' },      pt: { label: 'Sobre',     slug: 'sobre' } },
   contact: { de: { label: 'Kontakt',   slug: 'kontakt' },    pt: { label: 'Contacto',  slug: 'contacto' } },
-  imprint: { de: { label: 'Impressum', slug: 'impressum' },  pt: { label: 'Impressum', slug: 'impressum' } },
-  privacy: { de: { label: 'Datenschutz', slug: 'datenschutz' }, pt: { label: 'Privacidade', slug: 'privacidade' } },
+  imprint: { de: { label: 'Impressum & Datenschutz', slug: 'impressum' },  pt: { label: 'Impressum e privacidade', slug: 'impressum' } },
 };
 const ui = {
   de: { back: 'Zurück', lit: 'Literarische Veröffentlichungen', photo: 'Foto', videoLoad: 'Video laden', videoNote: 'Beim Laden werden Daten von {host} übertragen.',

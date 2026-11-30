@@ -15,6 +15,7 @@ RewriteRule ^ https://mariogomes.net%{REQUEST_URI} [L,R=301]
 
 # alter Pfad der Verwaltung
 RewriteRule ^verwaltung(/.*)?$ /admin/ [L,R=302]
+RewriteRule ^(pt/)?(datenschutz|privacidade)/?$ /$1impressum/ [L,R=301]
 </IfModule>
 
 ErrorDocument 404 /404.html
