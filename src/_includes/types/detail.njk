@@ -6,14 +6,15 @@
   <aside>{% include "tabnav.njk" %}</aside>
   <section class="content">
     <a class="back" href="{{ backUrl }}">← {{ backLabel }}</a>
-    <div class="detail">
+    {%- set book = (p.tab == 'text') -%}
+    <div class="detail{% if book %} book{% endif %}">
       <div class="info">
-        <h1>{{ e.title | typo }}</h1>
-        {% if p.tab == 'text' and e.images and e.images.length %}
-        <div class="bookcover">
+        {% if book %}<div class="bk">
+        {% if e.images and e.images.length %}<div class="bookcover">
         {%- for im in e.images %}{% figure im.image, '', im.credit, ui.photo, false %}{%- endfor %}
-        </div>
-        {% endif %}
+        </div>{% endif %}
+        <div class="bk-main">{% endif %}
+        <h1>{{ e.title | typo }}</h1>
         <p class="meta">
         {%- if p.tab == 'film' -%}
           {{ e.country }} {{ e.year }}<br>{{ e.kind }}{% if e.format %}, {{ e.format }}{% endif %}{% if e.role %}<br>{{ e.role }}{% endif %}
@@ -28,16 +29,23 @@
         {%- endif -%}
         </p>
         <div class="prose">{{ e.text | typo | md | safe }}</div>
+        {% if book %}{% if e.links and e.links.length %}
+        <ul class="links">
+        {%- for l in e.links %}<li><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ site.linkLabels[l.label][lang] or l.label }} ↗</a></li>{%- endfor %}
+        </ul>
+        {% endif %}
+        </div></div>{% endif %}
         {% if e.quotes and e.quotes.length %}
         {%- for q in e.quotes %}
         <blockquote><p>{% if lang == 'pt' %}«{% else %}»{% endif %}{{ q.text }}{% if lang == 'pt' %}»{% else %}«{% endif %}</p><footer>{{ q.source }}</footer></blockquote>
         {%- endfor %}
         {% endif %}
         {% if e.credits %}<div class="prose credits">{{ e.credits | typo | md | safe }}</div>{% endif %}
-        {% if e.links and e.links.length %}
+        {% if not book %}{% if e.links and e.links.length %}
         <ul class="links">
         {%- for l in e.links %}<li><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ site.linkLabels[l.label][lang] or l.label }} ↗</a></li>{%- endfor %}
         </ul>
+        {% endif %}
         {% endif %}
       </div>
       <div class="media">

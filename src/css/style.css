@@ -97,10 +97,13 @@ figure img{width:min(var(--imgw),100%);height:auto}
 figcaption{width:0;min-width:100%;font-size:12px;line-height:1.4;margin-top:6px}
 
 /* book cover: small, beside the info text */
-.bookcover{float:right;width:230px;margin:4px 0 12px 22px;display:flex;flex-direction:column;gap:12px}
-.bookcover figure{width:100%}
-.bookcover figure img{width:100%}
-.info::after{content:"";display:block;clear:both}
+.detail.book .info{flex:1 1 540px;max-width:560px}
+.detail.book .media{flex:1 1 320px}
+.bk{display:flex;gap:28px;align-items:flex-start}
+.bk-main{flex:1 1 0;min-width:0}
+.bookcover{flex:0 0 210px;width:210px;display:flex;flex-direction:column;gap:12px}
+.bookcover figure,.bookcover figure img{width:100%}
+@media (max-width:560px){.bk{flex-direction:column}.bookcover{flex-basis:auto;width:180px}}
 
 /* video facade */
 .video{aspect-ratio:16/9;background:var(--ph);width:min(var(--imgw),100%);position:relative}
