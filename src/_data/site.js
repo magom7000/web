@@ -1,9 +1,9 @@
 // Navigation, routes and interface strings (DE / PT)
 const tabs = [
-  { key: 'text',          de: { label: 'Text',          slug: 'text' },          pt: { label: 'Texto',   slug: 'texto' } },
-  { key: 'film',          de: { label: 'Film',          slug: 'film' },          pt: { label: 'Filme',   slug: 'filme' } },
+  { key: 'text',          de: { label: 'Text',          slug: 'text' },          pt: { label: 'Textos',  slug: 'textos' } },
+  { key: 'film',          de: { label: 'Film',          slug: 'film' },          pt: { label: 'Filmes',  slug: 'filmes' } },
   { key: 'sound',         de: { label: 'Sound',         slug: 'sound' },         pt: { label: 'Som',     slug: 'som' } },
-  { key: 'verschiedenes', de: { label: 'Sonstiges', slug: 'sonstiges' }, pt: { label: 'Diversos', slug: 'diversos' } },
+  { key: 'verschiedenes', de: { label: 'Sonstiges', slug: 'sonstiges' }, pt: { label: 'Outrxs', slug: 'outrxs' } },
 ];
 const subs = {
   weitere:        { tab: 'text', de: { label: 'Weitere Veröffentlichungen', slug: 'weitere-veroeffentlichungen' }, pt: { label: 'Outras publicações', slug: 'outras-publicacoes' } },
