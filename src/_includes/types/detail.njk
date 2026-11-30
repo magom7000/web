@@ -29,23 +29,17 @@
         {%- endif -%}
         </p>
         <div class="prose">{{ e.text | typo | md | safe }}</div>
-        {% if book %}{% if e.links and e.links.length %}
-        <ul class="links">
-        {%- for l in e.links %}<li><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ site.linkLabels[l.label][lang] or l.label }} ↗</a></li>{%- endfor %}
-        </ul>
-        {% endif %}
-        </div></div>{% endif %}
+        {% if book %}        </div></div>{% endif %}
         {% if e.quotes and e.quotes.length %}
         {%- for q in e.quotes %}
         <blockquote><p>{% if lang == 'pt' %}«{% else %}»{% endif %}{{ q.text }}{% if lang == 'pt' %}»{% else %}«{% endif %}</p><footer>{{ q.source }}</footer></blockquote>
         {%- endfor %}
         {% endif %}
         {% if e.credits %}<div class="prose credits">{{ e.credits | typo | md | safe }}</div>{% endif %}
-        {% if not book %}{% if e.links and e.links.length %}
+        {% if e.links and e.links.length %}
         <ul class="links">
         {%- for l in e.links %}<li><a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ site.linkLabels[l.label][lang] or l.label }} ↗</a></li>{%- endfor %}
         </ul>
-        {% endif %}
         {% endif %}
       </div>
       <div class="media">

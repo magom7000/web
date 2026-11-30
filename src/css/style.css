@@ -81,6 +81,7 @@ h1{margin:0 0 10px;font-size:34px;line-height:1.1;letter-spacing:-.03em;font-wei
 .prose a{overflow-wrap:anywhere}
 .prose a[target="_blank"]::after{content:" ↗";display:inline-block;text-decoration:none}
 .prose p{margin:0 0 1em}
+.prose h2{margin:72px 0 28px;font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:500}
 .prose.credits{font-size:14px;margin-top:24px}
 .prose.big{font-size:19px;line-height:1.55}
 .big{font-size:19px}

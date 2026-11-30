@@ -941,6 +941,7 @@ collections:
       buttons:
       - bold
       - italic
+      - heading-two
       - link
       editor_components: []
       modes:
@@ -952,6 +953,7 @@ collections:
       buttons:
       - bold
       - italic
+      - heading-two
       - link
       editor_components: []
       modes:
