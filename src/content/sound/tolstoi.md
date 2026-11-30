@@ -1,6 +1,6 @@
 ---
 title: Tolstoi
-year: '2013'
+year: "2013"
 text: |-
   Noise und Field-Recordings.
 
@@ -14,7 +14,7 @@ text_pt: |-
 
   Single.
 images:
-- image: /images/sound/tolstoi/tolstoi_01.jpg
-  caption: ''
-  credit: ''
+  - image: /images/uploads/05_tolstoi_cover_1400x1400.jpg
+    caption: ""
+    credit: ""
 ---
