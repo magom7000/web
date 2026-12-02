@@ -12,7 +12,7 @@ text: Mitten in einer Lebenskrise begibt sich ein junger Dichter aus Buenos
   Aires auf die Suche nach dem Erfinder Alberto Waiman, der in einem abgelegenen
   Dorf in der argentinischen Pampa lebt.
 text_pt: No meio duma crise existencial, um jovem poeta de Buenos Aires decide
-  viajar para a Pampa argentina em busca do inventor Alberto Waiman.
+  viajar para as Pampas argentinas em busca do inventor Alberto Waiman.
 credits: "Mit Cristian Forte und Alberto Waiman. Buch: Cristian Forte und Jorge
   Locane. Internationale Premiere: Guayaquil International Film Festival."
 credits_pt: "Com Cristian Forte e Alberto Waiman. Argumento: Cristian Forte e
