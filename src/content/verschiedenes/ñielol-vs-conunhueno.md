@@ -15,8 +15,7 @@ text_pt: "Em finais de fevereiro de 2025, teve lugar uma residência artística 
   Fotografias: Maida Aguirre."
 images:
   - image: /images/uploads/gomes_01-kopie.jpg
-  - image: /images/uploads/mg_03-kopie.jpg
-  - image: /images/uploads/mg_01-kopie.jpg
   - image: /images/uploads/mege_01-kopie.jpg
-  - image: /images/uploads/gomes_01-kopie.jpg
+  - image: /images/uploads/mg_01-kopie.jpg
+  - image: /images/uploads/mg_03-kopie.jpg
 ---
