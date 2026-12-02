@@ -1,5 +1,5 @@
 ---
-title: Ñielol vs. Conunhueno
+title: Informe final
 cover_fit: ""
 kind: Residenz
 kind_pt: Residência artística
