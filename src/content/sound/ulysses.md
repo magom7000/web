@@ -14,4 +14,5 @@ text_pt: |-
   Desenho gráfico: Marco Ugolini.
 images:
   - image: /images/uploads/ulysses_vinyl.jpg
+  - image: /images/uploads/cover_side_b.jpg
 ---
