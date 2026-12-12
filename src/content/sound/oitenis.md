@@ -14,9 +14,9 @@ images:
   - image: /images/sound/oitenis/oitenis_01.jpg
     caption: ""
     credit: ""
+  - image: /images/uploads/oiten_stage_plot.jpg
+  - image: /images/uploads/poster_athens_nov24.jpg
   - image: /images/sound/oitenis/oitenis_02.jpg
     caption: ""
     credit: ""
-  - image: /images/uploads/oiten_stage_plot.jpg
-  - image: /images/uploads/poster_athens_nov24.jpg
 ---
